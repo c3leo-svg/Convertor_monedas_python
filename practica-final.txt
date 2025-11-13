@@ -1,0 +1,40 @@
+Problematica
+"La empresa mexicana Supertech esta perdiendo dinero,  
+porque en las transacciones desde moneda internacional hay muchos errores del personal, 
+de Euros y Dolar a Peso Mex en los pagos internacionales"
+
+---------------------------------------
+
+---------------------------------------
+Algoritmo:
+1, Definir el valor actual del Euro y el Dolar con respecto al Peso mexicano
+2, Solicitar al usuario el tipo de conversion (Euro a Mex o Dolar a Mex)
+3, Solicitar al usuario el monto a cnvertir
+4, Realizar la conversion utilizando el cambio correspondiente
+5, Mostrar el resultado al usuario.
+---------------------------------------
+
+Pseudocodigo:
+Inicio
+    # Paso 1: Definir el valor actual del Euro y el Dolar
+    Definir tipo_cambio_eur_a_mxn = 23.79
+    Definir tipo_cambio_usd_a_mxn = 29.75
+
+    # Paso 2: Solicitar al usuario el tipo de conversion
+    Mostrar mensaje "Ingrese el tipo de conversion (USD/EUR): "
+    
+    # Paso 3: Solicitar al usuario el monto a cnvertir
+    Mostrar mensaje "Ingrese el monto a convertir: "
+    
+    # Paso 4: Realizar la conversion
+    # Paso 5: Mostrar el resultado al usuario.
+    Si tipo_cambio == EUR
+        Calcular resultado = monto_a_convertir * tipo_cambio_eur_a_mxn
+        Mostrar "Resultado de conversion a EUR es:", resultado
+    Sino tipo_cambio == USD
+        Calcular resultado = monto_a_convertir * tipo_cambio_usd_a_mxn
+         Mostrar "Resultado de conversion a USD es:", resultado
+    Sino
+        Mostrar mensaje: "No esta dispnoble es tipo de conversion solicitado"
+        
+    
